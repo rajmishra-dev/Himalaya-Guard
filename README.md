@@ -1,4 +1,4 @@
-# 🏔️ HimalayaWatch
+# 🏔️ Himalaya Guard
 
 **AI-based landslide and flood early warning system for the Himalayan region (Nepal + India), using NASA satellite data and machine learning.**
 
@@ -10,7 +10,7 @@
 
 ## 📌 About
 
-The Himalayas face frequent landslides and floods, often triggered by heavy rainfall, steep slopes and unstable terrain. HimalayaWatch collects satellite, weather and geographical data, analyzes it with machine learning, and shows a **risk score** for each zone on an interactive dashboard inspired by NASA's [EONET](https://eonet.gsfc.nasa.gov).
+The Himalayas face frequent landslides and floods, often triggered by heavy rainfall, steep slopes and unstable terrain. Himalaya Guard collects satellite, weather and geographical data, analyzes it with machine learning, and shows a **risk score** for each zone on an interactive dashboard inspired by NASA's [EONET](https://eonet.gsfc.nasa.gov).
 
 ## ✨ Features (Planned)
 
@@ -52,7 +52,7 @@ Data Collection → Preprocessing → Feature Engineering → ML Model → Risk 
 ## 📁 Project Structure
 
 ```
-himalaya-watch/
+himalaya-guard/
 ├── frontend/     # Website (HTML, CSS, JS)
 ├── backend/      # API (planned)
 ├── ml/           # Notebooks, models, source code
@@ -65,8 +65,8 @@ himalaya-watch/
 
 ```bash
 # Clone the repository
-git clone https://github.com/rajmishra-dev/himalaya-watch.git
-cd himalaya-watch
+git clone https://github.com/<your-username>/himalaya-guard.git
+cd himalaya-guard
 
 # Run the frontend
 # Open frontend/index.html in your browser
