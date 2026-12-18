@@ -65,7 +65,7 @@ himalaya-watch/
 
 ```bash
 # Clone the repository
-git clone https://github.com/<your-username>/himalaya-watch.git
+git clone https://github.com/rajmishra-dev/himalaya-watch.git
 cd himalaya-watch
 
 # Run the frontend
